@@ -1,0 +1,13 @@
+streamlit
+rasterio
+numpy
+matplotlib
+streamlit-folium
+folium
+plotly
+geopandas
+pandas
+openpyxl
+pyproj
+psycopg2-binary
+sqlalchemy
